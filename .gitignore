@@ -17,3 +17,9 @@ resources/_gen/
 *.fls
 *.fdb_latexmk
 *.toc
+
+# Local CV backups (anything under static/ gets published)
+static/files/cv/_backup_*/
+
+# Claude Code local settings
+.claude/settings.local.json
